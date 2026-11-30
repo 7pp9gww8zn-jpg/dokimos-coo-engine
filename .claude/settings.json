@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Edit(./your-work/**)"
+    ],
+    "deny": [
+      "Bash",
+      "WebFetch",
+      "WebSearch",
+      "Edit(./coo-engine.md)",
+      "Edit(./put-to-work.md)",
+      "Edit(./sort-intake.json)",
+      "Edit(./CLAUDE.md)",
+      "Edit(./AGENTS.md)",
+      "Edit(./README.md)",
+      "Edit(./START-HERE.md)",
+      "Edit(./HELP.md)",
+      "Edit(./LICENSE)",
+      "Edit(./.claude/**)",
+      "Edit(./.agents/**)"
+    ]
+  }
+}

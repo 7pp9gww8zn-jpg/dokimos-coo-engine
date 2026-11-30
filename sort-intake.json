@@ -1,0 +1,88 @@
+{
+  "replyHint": "Reply with a number, add a detail, or type your own answer.",
+  "cards": [
+    {
+      "id": "business_type",
+      "question": "What kind of business do you run?",
+      "choices": [
+        { "id": "food", "label": "Food or drinks" },
+        { "id": "service", "label": "Services" },
+        { "id": "retail", "label": "A shop or online store" },
+        { "id": "other", "label": "Something else" }
+      ]
+    },
+    {
+      "id": "team",
+      "question": "Who helps you run it?",
+      "choices": [
+        { "id": "solo", "label": "Just me" },
+        { "id": "family", "label": "Family or a partner" },
+        { "id": "staff", "label": "Staff or contractors" },
+        { "id": "other", "label": "Something else" }
+      ]
+    },
+    {
+      "id": "work_channel",
+      "question": "Where do most orders or requests come in?",
+      "choices": [
+        { "id": "messaging", "label": "WhatsApp or other messages" },
+        { "id": "in_person", "label": "In person" },
+        { "id": "online", "label": "A website, app or online store" },
+        { "id": "phone_email", "label": "Calls or email" },
+        { "id": "other", "label": "Somewhere else or a mix" }
+      ]
+    },
+    {
+      "id": "owner_bottleneck",
+      "question": "If you took a day off, what work would wait for you?",
+      "choices": [
+        { "id": "customer_requests", "label": "Replying to customers or taking orders" },
+        { "id": "coordination", "label": "Planning the work or assigning it" },
+        { "id": "checking", "label": "Checking the work or handling problems" },
+        { "id": "admin", "label": "Keeping records or following up on payments" },
+        { "id": "other", "label": "Something else" }
+      ]
+    },
+    {
+      "id": "task_pattern",
+      "question": "Which best describes how you do this job?",
+      "choices": [
+        { "id": "same_rule", "label": "I follow the same rule most times" },
+        { "id": "words", "label": "I read or write something that someone can check" },
+        { "id": "judgment", "label": "I have to judge each case myself" },
+        { "id": "unknown", "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "next_action",
+      "question": "What would you like to do next?",
+      "choices": [
+        { "id": "card", "label": "Make a card for this job" },
+        { "id": "another_job", "label": "Sort another job" },
+        { "id": "stop", "label": "Stop here" }
+      ]
+    },
+    {
+      "id": "frequency",
+      "question": "How often do you do that task?",
+      "choices": [
+        { "id": "daily", "label": "Daily or almost daily" },
+        { "id": "several_weekly", "label": "A few times a week" },
+        { "id": "weekly", "label": "About once a week" },
+        { "id": "less_often", "label": "Less often" },
+        { "id": "unknown", "label": "Not sure" }
+      ]
+    },
+    {
+      "id": "duration",
+      "question": "Roughly how long does it take each time?",
+      "choices": [
+        { "id": "under_15", "label": "Under 15 minutes" },
+        { "id": "15_to_29", "label": "15–29 minutes" },
+        { "id": "30_to_59", "label": "30–59 minutes" },
+        { "id": "60_or_more", "label": "An hour or more" },
+        { "id": "unknown", "label": "Not sure" }
+      ]
+    }
+  ]
+}
